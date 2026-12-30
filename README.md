@@ -69,3 +69,5 @@ docs            methodology, sources, review guide, deployment
 - Geographic markers are a short hand-entered list.
 - Indonesian text has not been proofread by a second person.
 - Accessibility was designed for and partly tested; it has not been audited with a screen reader.
+
+The implementation report is in `docs/FINAL_REPORT.md`.
