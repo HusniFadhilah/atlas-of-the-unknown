@@ -96,7 +96,7 @@ export default function QuestionPage() {
           <h3>{tr('Status and why', 'Status dan alasannya')}</h3>
           <p>{x(q.statusNote)}</p>
           <p className="small muted">{tr('Scope', 'Cakupan')}: {x(q.statusScope)}</p>
-          <p className="small muted">{q.reviewed ? `${tr('Reviewed', 'Ditinjau')} ${q.reviewed}` : tr('Not reviewed', 'Belum ditinjau')}</p>
+          <p className="small muted">{q.reviewed ? `${tr('AI-checked', 'Diperiksa AI')} ${q.reviewed}` : tr('Not reviewed', 'Belum ditinjau')}</p>
           <Refs ids={q.statusRefs} />
         </div>
         {q.viz && <Viz k={q.viz} />}

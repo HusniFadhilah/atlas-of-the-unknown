@@ -13,7 +13,7 @@
 
 - 100 questions: 15 full entries, 85 candidates (5 of which had their status checked).
 - 111 curator-written relationships, 49 of them with references.
-- 112 literature records: 100 checked against Crossref metadata, 7 read as web pages, 5 preprints not machine-checked.
+- 113 literature records: 100 checked against Crossref metadata, 8 read as web pages, 5 preprints not machine-checked.
 - 20 datasets, linked and not copied.
 
 ## Full entries
@@ -62,3 +62,7 @@ Dark matter; accelerating expansion; habitable worlds; quantum gravity; black-ho
 4. Screen-reader audit and testing on real devices and other browsers.
 5. Proofreading of the Indonesian text.
 6. Split the large JavaScript bundles.
+
+## Second check before deployment
+
+The mathematics status claims were re-checked against the Clay Mathematics Institute pages, the Lean community statement and the OpenAI announcement. The Riemann entry was corrected to include the Lean certification and the use of Claude. This was not an expert review, and the other full entries were not re-read.

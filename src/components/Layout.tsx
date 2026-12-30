@@ -43,7 +43,10 @@ export default function Layout() {
           </div>
         ))}
       </nav>
-      <main id="main" tabIndex={-1}><Outlet /></main>
+      <main id="main" tabIndex={-1}>
+        <Outlet />
+        <p className="small muted disclaimer">{tr('Curated with AI (Claude, by Anthropic). Not reviewed by domain experts. Check the sources.', 'Dikurasi dengan AI (Claude, buatan Anthropic). Belum ditinjau pakar. Periksa sumbernya.')}</p>
+      </main>
     </div>
   );
 }

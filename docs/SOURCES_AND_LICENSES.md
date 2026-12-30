@@ -38,9 +38,9 @@ No paper text, abstracts, figures or InterRidge records are redistributed.
 | three | 0.188.0 | MIT |
 | zod | 4.6.7 | MIT |
 
-## Literature (112 records)
+## Literature (113 records)
 
-Checked against Crossref metadata: 100. Read as a web page: 7. Not machine-checked: 5. Preprints: 5.
+Checked against Crossref metadata: 100. Read as a web page: 8. Not machine-checked: 5. Preprints: 5.
 
 "Checked" means the record exists with the stated title and venue. It does not mean an expert confirmed that each sentence in the atlas matches the paper.
 
@@ -143,6 +143,7 @@ Checked against Crossref metadata: 100. Read as a web page: 7. Not machine-check
 | alphafold21 | 2021 | Highly accurate protein structure prediction with AlphaFold | 10.1038/s41586-021-03819-2 | crossref, 2026-12-31 |
 | subglacial22 | 2022 | Subglacial lakes and their changing role in a warming climate | 10.1038/s43017-021-00246-9 | crossref, 2026-12-31 |
 | clay_list | 2026 | Millennium Prize Problems (problem list with current labels) | https://www.claymath.org/millennium-problems/ | web_page, 2026-12-31 |
+| lean_rh26 | 2026 | Lean verification of the Riemann Hypothesis (joint statement, 21 November 2026) | https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ | web_page, 2026-12-31 |
 | clay_news26 | 2026 | Millennium Prize Problems update (23 December 2026) | https://www.claymath.org/news/millennium-prize-problems-update-2/ | web_page, 2026-12-31 |
 | seabed26 | 2026 | Global seabed mapping reaches new milestone (20 April 2026) | https://seabed2030.org/2026/04/20/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year/ | web_page, 2026-12-31 |
 | desi_news | 2025 | New DESI results strengthen hints that dark energy may evolve | https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/ | web_page, 2026-12-31 |

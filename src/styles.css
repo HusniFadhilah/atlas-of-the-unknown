@@ -58,6 +58,7 @@
   .navgroup a { display: block; padding: .45rem .6rem; border-radius: 6px; color: var(--soft); text-decoration: none; }
   .navgroup a.active, .navgroup a[aria-current=page] { background: var(--panel); color: var(--ink); box-shadow: inset 3px 0 0 var(--amber); }
   main { padding: 1.25rem 1rem 5rem; min-width: 0; outline: none; }
+  .disclaimer { margin-top: 3rem; padding-top: 1rem; border-top: 1px dotted var(--line); }
   @media (min-width: 960px) {
     .shell { display: grid; grid-template-columns: 236px minmax(0, 1fr); grid-template-rows: auto 1fr; }
     .topbar { grid-column: 1 / -1; }
